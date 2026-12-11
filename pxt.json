@@ -1,6 +1,6 @@
 {
-    "name": "Anix_Game_Super_cool_:)",
-    "description": "",
+    "name": "YEHE-QUEST",
+    "description": "Just a random game",
     "dependencies": {
         "device": "*"
     },
